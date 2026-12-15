@@ -1,0 +1,316 @@
+{
+  "generated_at_utc": "2026-12-15T10:48:46Z",
+  "corpus_size": 46600,
+  "in_domain_questions": 1000,
+  "out_of_domain_questions": 24,
+  "min_in_domain_answer_rate": 0.95,
+  "chosen": {
+    "min_dense_similarity": 0.68,
+    "min_lexical_score_per_token": 0.0,
+    "in_domain_answer_rate": 0.967,
+    "out_of_domain_refusal_rate": 0.9167
+  },
+  "in_domain_signal_summary": {
+    "dense_top1_p05": 0.6935,
+    "dense_top1_median": 0.8065,
+    "lexical_per_token_p05": 1.0395,
+    "lexical_per_token_median": 1.5645
+  },
+  "out_of_domain_signal_summary": {
+    "dense_top1_p50": 0.4948,
+    "dense_top1_p95": 0.6884,
+    "lexical_per_token_p50": 2.1891,
+    "lexical_per_token_p95": 2.9419
+  },
+  "operating_points": [
+    {
+      "min_dense_similarity": 0.4,
+      "min_lexical_score_per_token": 0.0,
+      "in_domain_answer_rate": 1.0,
+      "out_of_domain_refusal_rate": 0.1667
+    },
+    {
+      "min_dense_similarity": 0.4,
+      "min_lexical_score_per_token": 0.8,
+      "in_domain_answer_rate": 0.997,
+      "out_of_domain_refusal_rate": 0.4167
+    },
+    {
+      "min_dense_similarity": 0.4,
+      "min_lexical_score_per_token": 1.2,
+      "in_domain_answer_rate": 0.841,
+      "out_of_domain_refusal_rate": 0.4167
+    },
+    {
+      "min_dense_similarity": 0.4,
+      "min_lexical_score_per_token": 1.6,
+      "in_domain_answer_rate": 0.476,
+      "out_of_domain_refusal_rate": 0.4583
+    },
+    {
+      "min_dense_similarity": 0.4,
+      "min_lexical_score_per_token": 2.0,
+      "in_domain_answer_rate": 0.274,
+      "out_of_domain_refusal_rate": 0.5
+    },
+    {
+      "min_dense_similarity": 0.4,
+      "min_lexical_score_per_token": 2.4,
+      "in_domain_answer_rate": 0.17,
+      "out_of_domain_refusal_rate": 0.75
+    },
+    {
+      "min_dense_similarity": 0.5,
+      "min_lexical_score_per_token": 0.0,
+      "in_domain_answer_rate": 1.0,
+      "out_of_domain_refusal_rate": 0.5
+    },
+    {
+      "min_dense_similarity": 0.5,
+      "min_lexical_score_per_token": 0.8,
+      "in_domain_answer_rate": 0.997,
+      "out_of_domain_refusal_rate": 0.5417
+    },
+    {
+      "min_dense_similarity": 0.5,
+      "min_lexical_score_per_token": 1.2,
+      "in_domain_answer_rate": 0.841,
+      "out_of_domain_refusal_rate": 0.5417
+    },
+    {
+      "min_dense_similarity": 0.5,
+      "min_lexical_score_per_token": 1.6,
+      "in_domain_answer_rate": 0.476,
+      "out_of_domain_refusal_rate": 0.5833
+    },
+    {
+      "min_dense_similarity": 0.5,
+      "min_lexical_score_per_token": 2.0,
+      "in_domain_answer_rate": 0.274,
+      "out_of_domain_refusal_rate": 0.625
+    },
+    {
+      "min_dense_similarity": 0.5,
+      "min_lexical_score_per_token": 2.4,
+      "in_domain_answer_rate": 0.17,
+      "out_of_domain_refusal_rate": 0.8333
+    },
+    {
+      "min_dense_similarity": 0.55,
+      "min_lexical_score_per_token": 0.0,
+      "in_domain_answer_rate": 1.0,
+      "out_of_domain_refusal_rate": 0.7917
+    },
+    {
+      "min_dense_similarity": 0.55,
+      "min_lexical_score_per_token": 0.8,
+      "in_domain_answer_rate": 0.997,
+      "out_of_domain_refusal_rate": 0.7917
+    },
+    {
+      "min_dense_similarity": 0.55,
+      "min_lexical_score_per_token": 1.2,
+      "in_domain_answer_rate": 0.841,
+      "out_of_domain_refusal_rate": 0.7917
+    },
+    {
+      "min_dense_similarity": 0.55,
+      "min_lexical_score_per_token": 1.6,
+      "in_domain_answer_rate": 0.476,
+      "out_of_domain_refusal_rate": 0.7917
+    },
+    {
+      "min_dense_similarity": 0.55,
+      "min_lexical_score_per_token": 2.0,
+      "in_domain_answer_rate": 0.274,
+      "out_of_domain_refusal_rate": 0.7917
+    },
+    {
+      "min_dense_similarity": 0.55,
+      "min_lexical_score_per_token": 2.4,
+      "in_domain_answer_rate": 0.17,
+      "out_of_domain_refusal_rate": 0.875
+    },
+    {
+      "min_dense_similarity": 0.6,
+      "min_lexical_score_per_token": 0.0,
+      "in_domain_answer_rate": 0.997,
+      "out_of_domain_refusal_rate": 0.875
+    },
+    {
+      "min_dense_similarity": 0.6,
+      "min_lexical_score_per_token": 0.8,
+      "in_domain_answer_rate": 0.994,
+      "out_of_domain_refusal_rate": 0.875
+    },
+    {
+      "min_dense_similarity": 0.6,
+      "min_lexical_score_per_token": 1.2,
+      "in_domain_answer_rate": 0.838,
+      "out_of_domain_refusal_rate": 0.875
+    },
+    {
+      "min_dense_similarity": 0.6,
+      "min_lexical_score_per_token": 1.6,
+      "in_domain_answer_rate": 0.475,
+      "out_of_domain_refusal_rate": 0.875
+    },
+    {
+      "min_dense_similarity": 0.6,
+      "min_lexical_score_per_token": 2.0,
+      "in_domain_answer_rate": 0.273,
+      "out_of_domain_refusal_rate": 0.875
+    },
+    {
+      "min_dense_similarity": 0.6,
+      "min_lexical_score_per_token": 2.4,
+      "in_domain_answer_rate": 0.17,
+      "out_of_domain_refusal_rate": 0.9167
+    },
+    {
+      "min_dense_similarity": 0.65,
+      "min_lexical_score_per_token": 0.0,
+      "in_domain_answer_rate": 0.986,
+      "out_of_domain_refusal_rate": 0.875
+    },
+    {
+      "min_dense_similarity": 0.65,
+      "min_lexical_score_per_token": 0.8,
+      "in_domain_answer_rate": 0.983,
+      "out_of_domain_refusal_rate": 0.875
+    },
+    {
+      "min_dense_similarity": 0.65,
+      "min_lexical_score_per_token": 1.2,
+      "in_domain_answer_rate": 0.828,
+      "out_of_domain_refusal_rate": 0.875
+    },
+    {
+      "min_dense_similarity": 0.65,
+      "min_lexical_score_per_token": 1.6,
+      "in_domain_answer_rate": 0.472,
+      "out_of_domain_refusal_rate": 0.875
+    },
+    {
+      "min_dense_similarity": 0.65,
+      "min_lexical_score_per_token": 2.0,
+      "in_domain_answer_rate": 0.272,
+      "out_of_domain_refusal_rate": 0.875
+    },
+    {
+      "min_dense_similarity": 0.65,
+      "min_lexical_score_per_token": 2.4,
+      "in_domain_answer_rate": 0.169,
+      "out_of_domain_refusal_rate": 0.9167
+    },
+    {
+      "min_dense_similarity": 0.7,
+      "min_lexical_score_per_token": 0.0,
+      "in_domain_answer_rate": 0.934,
+      "out_of_domain_refusal_rate": 0.9583
+    },
+    {
+      "min_dense_similarity": 0.7,
+      "min_lexical_score_per_token": 0.8,
+      "in_domain_answer_rate": 0.932,
+      "out_of_domain_refusal_rate": 0.9583
+    },
+    {
+      "min_dense_similarity": 0.7,
+      "min_lexical_score_per_token": 1.2,
+      "in_domain_answer_rate": 0.787,
+      "out_of_domain_refusal_rate": 0.9583
+    },
+    {
+      "min_dense_similarity": 0.7,
+      "min_lexical_score_per_token": 1.6,
+      "in_domain_answer_rate": 0.449,
+      "out_of_domain_refusal_rate": 0.9583
+    },
+    {
+      "min_dense_similarity": 0.7,
+      "min_lexical_score_per_token": 2.0,
+      "in_domain_answer_rate": 0.255,
+      "out_of_domain_refusal_rate": 0.9583
+    },
+    {
+      "min_dense_similarity": 0.7,
+      "min_lexical_score_per_token": 2.4,
+      "in_domain_answer_rate": 0.16,
+      "out_of_domain_refusal_rate": 0.9583
+    },
+    {
+      "min_dense_similarity": 0.75,
+      "min_lexical_score_per_token": 0.0,
+      "in_domain_answer_rate": 0.799,
+      "out_of_domain_refusal_rate": 1.0
+    },
+    {
+      "min_dense_similarity": 0.75,
+      "min_lexical_score_per_token": 0.8,
+      "in_domain_answer_rate": 0.797,
+      "out_of_domain_refusal_rate": 1.0
+    },
+    {
+      "min_dense_similarity": 0.75,
+      "min_lexical_score_per_token": 1.2,
+      "in_domain_answer_rate": 0.681,
+      "out_of_domain_refusal_rate": 1.0
+    },
+    {
+      "min_dense_similarity": 0.75,
+      "min_lexical_score_per_token": 1.6,
+      "in_domain_answer_rate": 0.395,
+      "out_of_domain_refusal_rate": 1.0
+    },
+    {
+      "min_dense_similarity": 0.75,
+      "min_lexical_score_per_token": 2.0,
+      "in_domain_answer_rate": 0.226,
+      "out_of_domain_refusal_rate": 1.0
+    },
+    {
+      "min_dense_similarity": 0.75,
+      "min_lexical_score_per_token": 2.4,
+      "in_domain_answer_rate": 0.14,
+      "out_of_domain_refusal_rate": 1.0
+    },
+    {
+      "min_dense_similarity": 0.8,
+      "min_lexical_score_per_token": 0.0,
+      "in_domain_answer_rate": 0.538,
+      "out_of_domain_refusal_rate": 1.0
+    },
+    {
+      "min_dense_similarity": 0.8,
+      "min_lexical_score_per_token": 0.8,
+      "in_domain_answer_rate": 0.538,
+      "out_of_domain_refusal_rate": 1.0
+    },
+    {
+      "min_dense_similarity": 0.8,
+      "min_lexical_score_per_token": 1.2,
+      "in_domain_answer_rate": 0.462,
+      "out_of_domain_refusal_rate": 1.0
+    },
+    {
+      "min_dense_similarity": 0.8,
+      "min_lexical_score_per_token": 1.6,
+      "in_domain_answer_rate": 0.276,
+      "out_of_domain_refusal_rate": 1.0
+    },
+    {
+      "min_dense_similarity": 0.8,
+      "min_lexical_score_per_token": 2.0,
+      "in_domain_answer_rate": 0.16,
+      "out_of_domain_refusal_rate": 1.0
+    },
+    {
+      "min_dense_similarity": 0.8,
+      "min_lexical_score_per_token": 2.4,
+      "in_domain_answer_rate": 0.103,
+      "out_of_domain_refusal_rate": 1.0
+    }
+  ],
+  "elapsed_seconds": 39.0
+}

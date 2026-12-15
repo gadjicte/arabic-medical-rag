@@ -1,0 +1,26 @@
+# Raw dataset: re-downloaded by `python -m medrag download`
+data/*
+!data/.gitkeep
+
+# Model caches and the built index (can be hundreds of MB)
+.cache/
+*.npy
+*.npz
+*.part
+models/
+huggingface/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.env
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,10 @@
+# Tested on Python 3.10.12, Linux, CPU only, no GPU and no API key.
+# For uv, the CPU-only PyTorch index is configured in pyproject.toml.
+# For pip, install torch first with:
+#   pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cpu
+numpy==2.2.6
+pandas==2.3.3
+rank-bm25==0.2.2
+torch==2.14.1
+transformers==5.20.2
+sentence-transformers==6.3.0

@@ -1,0 +1,484 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-12-15T10:54:56+00:00",
+    "corpus_size": 46600,
+    "eval_queries": 1000,
+    "dataset_url": "https://huggingface.co/datasets/Youssefx64/Medical-Consultation-Questions-in-Arabic/resolve/main/questions.csv",
+    "corpus_fingerprint": "5a78568ace4570355bfcf7c13734578c",
+    "embedding_backend": "sentence-transformers",
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "embedding_dim": 384,
+    "max_seq_length": 128,
+    "rrf_k": 60,
+    "rrf_depth": 100,
+    "fusion_weights": {
+      "bm25": 3.0,
+      "dense": 1.0
+    },
+    "bm25_k1": 1.5,
+    "bm25_b": 0.75,
+    "text_config": {
+      "normalize": true,
+      "light_stem": true,
+      "strip_stopwords": false,
+      "min_token_chars": 2
+    },
+    "seed": 13,
+    "python": "3.10.12",
+    "platform": "Linux-7.3.4-x86_64-with-glibc2.35",
+    "versions": {
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "rank-bm25": "0.2.2",
+      "torch": "2.14.1+cpu",
+      "sentence-transformers": "6.3.0",
+      "transformers": "5.20.2"
+    },
+    "elapsed_seconds": 39.5
+  },
+  "relevance_definition": "A retrieved document is relevant when its Category equals the held-out query's Category. No answer text is involved: the dataset has no answer column.",
+  "primary_config": "hybrid_rrf",
+  "configs": {
+    "bm25": {
+      "n": 1000,
+      "hit@1": 0.621,
+      "hit@3": 0.79,
+      "mrr@10": 0.7174
+    },
+    "dense": {
+      "n": 1000,
+      "hit@1": 0.555,
+      "hit@3": 0.713,
+      "mrr@10": 0.6516
+    },
+    "hybrid_rrf": {
+      "n": 1000,
+      "hit@1": 0.625,
+      "hit@3": 0.804,
+      "mrr@10": 0.7241
+    },
+    "hybrid_minmax": {
+      "n": 1000,
+      "hit@1": 0.627,
+      "hit@3": 0.794,
+      "mrr@10": 0.7241
+    }
+  },
+  "per_category": [
+    {
+      "category": "أمراض نسائية",
+      "n": 303,
+      "hit@1": 0.8086,
+      "hit@3": 0.9505,
+      "mrr@10": 0.8809
+    },
+    {
+      "category": "الصحة الجنسية",
+      "n": 156,
+      "hit@1": 0.8205,
+      "hit@3": 0.9679,
+      "mrr@10": 0.8913
+    },
+    {
+      "category": "أمراض العضلات والعظام و المفاصل",
+      "n": 77,
+      "hit@1": 0.6494,
+      "hit@3": 0.8571,
+      "mrr@10": 0.757
+    },
+    {
+      "category": "الطب العام",
+      "n": 74,
+      "hit@1": 0.3243,
+      "hit@3": 0.5676,
+      "mrr@10": 0.4938
+    },
+    {
+      "category": "أمراض نفسية",
+      "n": 52,
+      "hit@1": 0.5962,
+      "hit@3": 0.8077,
+      "mrr@10": 0.7074
+    },
+    {
+      "category": "الأمراض الجلدية",
+      "n": 35,
+      "hit@1": 0.5714,
+      "hit@3": 0.8,
+      "mrr@10": 0.6919
+    },
+    {
+      "category": "أمراض الجهاز الهضمي",
+      "n": 32,
+      "hit@1": 0.5625,
+      "hit@3": 0.8125,
+      "mrr@10": 0.6758
+    },
+    {
+      "category": "جراحة عامة",
+      "n": 30,
+      "hit@1": 0.3667,
+      "hit@3": 0.7333,
+      "mrr@10": 0.5756
+    },
+    {
+      "category": "أمراض الأطفال",
+      "n": 25,
+      "hit@1": 0.48,
+      "hit@3": 0.8,
+      "mrr@10": 0.6468
+    },
+    {
+      "category": "تغذية",
+      "n": 23,
+      "hit@1": 0.5652,
+      "hit@3": 0.7826,
+      "mrr@10": 0.6906
+    },
+    {
+      "category": "علم الصيدلة",
+      "n": 23,
+      "hit@1": 0.2609,
+      "hit@3": 0.5652,
+      "mrr@10": 0.4634
+    },
+    {
+      "category": "امراض العيون",
+      "n": 22,
+      "hit@1": 0.8182,
+      "hit@3": 0.9545,
+      "mrr@10": 0.8977
+    },
+    {
+      "category": "أمراض المسالك البولية والتناسلية",
+      "n": 20,
+      "hit@1": 0.35,
+      "hit@3": 0.55,
+      "mrr@10": 0.4738
+    },
+    {
+      "category": "أمراض الأسنان",
+      "n": 20,
+      "hit@1": 0.65,
+      "hit@3": 0.75,
+      "mrr@10": 0.7162
+    },
+    {
+      "category": "ارتفاع ضغط الدم",
+      "n": 11,
+      "hit@1": 0.8182,
+      "hit@3": 0.9091,
+      "mrr@10": 0.8636
+    },
+    {
+      "category": "أنف، أذن وحنجرة",
+      "n": 8,
+      "hit@1": 0.0,
+      "hit@3": 0.625,
+      "mrr@10": 0.3167
+    },
+    {
+      "category": "أمراض الغدد الصماء",
+      "n": 8,
+      "hit@1": 0.125,
+      "hit@3": 0.125,
+      "mrr@10": 0.2241
+    },
+    {
+      "category": "الصحة النفسية",
+      "n": 7,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr@10": 0.049
+    },
+    {
+      "category": "إدمان",
+      "n": 6,
+      "hit@1": 0.5,
+      "hit@3": 0.5,
+      "mrr@10": 0.5417
+    },
+    {
+      "category": "صحة الطفل",
+      "n": 6,
+      "hit@1": 0.1667,
+      "hit@3": 0.3333,
+      "mrr@10": 0.25
+    },
+    {
+      "category": "الأورام الخبيثة والحميدة",
+      "n": 5,
+      "hit@1": 0.6,
+      "hit@3": 0.6,
+      "mrr@10": 0.6
+    },
+    {
+      "category": "أمراض القلب و الشرايين",
+      "n": 5,
+      "hit@1": 0.4,
+      "hit@3": 0.6,
+      "mrr@10": 0.4667
+    },
+    {
+      "category": "الحمل والولادة",
+      "n": 5,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr@10": 0.1
+    },
+    {
+      "category": "الأمراض الجنسية",
+      "n": 5,
+      "hit@1": 0.2,
+      "hit@3": 0.2,
+      "mrr@10": 0.2
+    },
+    {
+      "category": "الأمراض العصبية",
+      "n": 4,
+      "hit@1": 0.25,
+      "hit@3": 0.25,
+      "mrr@10": 0.25
+    },
+    {
+      "category": "البشرة والجمال",
+      "n": 3,
+      "hit@1": 0.6667,
+      "hit@3": 0.6667,
+      "mrr@10": 0.6667
+    },
+    {
+      "category": "أمراض باطنية",
+      "n": 2,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "category": "مرض السكري",
+      "n": 2,
+      "hit@1": 0.0,
+      "hit@3": 1.0,
+      "mrr@10": 0.5
+    },
+    {
+      "category": "أمراض الجهاز التنفسي",
+      "n": 2,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr@10": 0.1339
+    },
+    {
+      "category": "أمراض الفم",
+      "n": 2,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "category": "أمراض الدم",
+      "n": 2,
+      "hit@1": 1.0,
+      "hit@3": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "category": "صحة الرجل",
+      "n": 1,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "category": "طب الأسنان",
+      "n": 1,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "category": "صحة المرأة",
+      "n": 1,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "category": "جراحة الأعصاب",
+      "n": 1,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "category": "العقم",
+      "n": 1,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "category": "صحة عامة",
+      "n": 1,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "category": "علاج طبيعي",
+      "n": 1,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "category": "فيتامينات و معادن",
+      "n": 1,
+      "hit@1": 1.0,
+      "hit@3": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "category": "علم السموم",
+      "n": 1,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "category": "جراحة العظام",
+      "n": 1,
+      "hit@1": 1.0,
+      "hit@3": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "category": "علم التشريح",
+      "n": 1,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr@10": 0.1667
+    },
+    {
+      "category": "مطاعيم و لقاحات",
+      "n": 1,
+      "hit@1": 0.0,
+      "hit@3": 1.0,
+      "mrr@10": 0.3333
+    },
+    {
+      "category": "صحة الأسنان",
+      "n": 1,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "category": "الامراض الوراثية",
+      "n": 1,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "category": "تاريخ الطب",
+      "n": 1,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "category": "هرمونات",
+      "n": 1,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "category": "جراحة المسالك البولية",
+      "n": 1,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr@10": 0.1429
+    },
+    {
+      "category": "أرجية  حساسية",
+      "n": 1,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "category": "الصحة و الرياضة",
+      "n": 1,
+      "hit@1": 1.0,
+      "hit@3": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "category": "الامراض المعدية",
+      "n": 1,
+      "hit@1": 0.0,
+      "hit@3": 1.0,
+      "mrr@10": 0.5
+    },
+    {
+      "category": "إسعاف أولي",
+      "n": 1,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "category": "رمضان",
+      "n": 1,
+      "hit@1": 1.0,
+      "hit@3": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "category": "جراحة الأوعية الدموية",
+      "n": 1,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "category": "جراحة تجميل",
+      "n": 1,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "category": "جراحة الفك والأسنان",
+      "n": 1,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "mrr@10": 0.0
+    }
+  ],
+  "gate": {
+    "thresholds": {
+      "min_dense_similarity": 0.68,
+      "min_lexical_score_per_token": 0.0
+    },
+    "in_domain_answer_rate": 0.967,
+    "in_domain_refusal_reasons": {
+      "accepted": 967,
+      "low_dense_similarity": 33
+    },
+    "out_of_domain_probes": 24,
+    "out_of_domain_refusal_rate": 0.9167,
+    "out_of_domain_reasons": {
+      "low_dense_similarity": 22,
+      "accepted": 2
+    }
+  },
+  "diagnostics": {
+    "near_duplicate_top1_rate": 0.003,
+    "near_duplicate_definition": "token Jaccard >= 0.8 between the query and its top-1 hit",
+    "random_baseline_hit@1": 0.1511,
+    "mean_retrieval_ms": 3.68
+  }
+}
