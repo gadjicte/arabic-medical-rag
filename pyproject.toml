@@ -1,0 +1,32 @@
+[project]
+name = "arabic-medical-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Yousef Fady Gamil Mahroos", email = "gidgect@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "numpy==2.2.6",
+    "pandas==2.3.3",
+    "rank-bm25==0.2.2",
+    "torch==2.14.1",
+    "transformers==5.20.2",
+    "sentence-transformers==6.3.0",
+]
+
+[project.scripts]
+arabic-medical-rag = "arabic_medical_rag:main"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
