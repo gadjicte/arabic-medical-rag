@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Arabic Medical Retrieval-Augmented QA
 
 A retrieval-augmented system over 47,705 Arabic medical consultation questions:
